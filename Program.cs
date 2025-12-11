@@ -3,10 +3,8 @@ using System.Runtime.InteropServices;
 using MathGame;
 using System.Diagnostics;
 
-
 // Start the game       false = alreadyPlayed
 gameStart(false);
-
 
 // Start the game providing an option with play or no.
 void gameStart(bool alreadyPlayed)
